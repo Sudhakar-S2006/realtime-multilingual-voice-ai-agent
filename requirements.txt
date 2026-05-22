@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+redis
+sqlalchemy
+openai
+twilio
+websockets
